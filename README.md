@@ -83,7 +83,7 @@ interface Project {
 
 ## Submission
 
-Push your work to this repo. Your last commit timestamp is the cutoff.
+Record a video of you working on the assessment and submit it to the provided email address.
 
 **Tip:** Prioritize shipping a working end-to-end experience. A functional dashboard with clean basics beats a half-finished one with fancy animations.
 
