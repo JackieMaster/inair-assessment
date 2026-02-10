@@ -1,0 +1,404 @@
+{
+  "projects": [
+    {
+      "id": "proj_001",
+      "name": "Brand Refresh Landing Page",
+      "client": { "id": "cli_001", "name": "Greenleaf Organics" },
+      "status": "Active",
+      "dueDate": "2025-03-15",
+      "budget": 12000
+    },
+    {
+      "id": "proj_002",
+      "name": "Customer Portal Redesign",
+      "client": { "id": "cli_002", "name": "Pinnacle Financial Group" },
+      "status": "Active",
+      "dueDate": "2025-04-30",
+      "budget": 45000
+    },
+    {
+      "id": "proj_003",
+      "name": "Mobile App Onboarding Flow",
+      "client": { "id": "cli_003", "name": "SwiftRide Logistics" },
+      "status": "Completed",
+      "dueDate": "2025-01-20",
+      "budget": 28000
+    },
+    {
+      "id": "proj_004",
+      "name": "E-commerce Product Catalog",
+      "client": { "id": "cli_004", "name": "Velvet & Stone" },
+      "status": "Active",
+      "dueDate": "2025-05-10",
+      "budget": 35000
+    },
+    {
+      "id": "proj_005",
+      "name": "Internal HR Dashboard",
+      "client": null,
+      "status": "On Hold",
+      "dueDate": "2025-06-01",
+      "budget": 18000
+    },
+    {
+      "id": "proj_006",
+      "name": "Inventory Management System",
+      "client": { "id": "cli_005", "name": "BrightPath Wellness" },
+      "status": "Active",
+      "dueDate": "2025-03-28",
+      "budget": 52000
+    },
+    {
+      "id": "proj_007",
+      "name": "Marketing Analytics Dashboard",
+      "client": { "id": "cli_006", "name": "Cobalt Media Agency" },
+      "status": "Completed",
+      "dueDate": "2024-12-15",
+      "budget": 22000
+    },
+    {
+      "id": "proj_008",
+      "name": "Vendor Onboarding Portal",
+      "client": { "id": "cli_007", "name": "Atlas Supply Co." },
+      "status": "Active",
+      "dueDate": "2025-04-15",
+      "budget": null
+    },
+    {
+      "id": "proj_009",
+      "name": "Event Registration Platform",
+      "client": { "id": "cli_008", "name": "ClearView Events" },
+      "status": "On Hold",
+      "dueDate": null,
+      "budget": 30000
+    },
+    {
+      "id": "proj_010",
+      "name": "Patient Intake Form Builder",
+      "client": { "id": "cli_009", "name": "Meridian Health Partners" },
+      "status": "Active",
+      "dueDate": "2025-05-22",
+      "budget": 41000
+    },
+    {
+      "id": "proj_011",
+      "name": "Real Estate Listing Interface",
+      "client": { "id": "cli_010", "name": "Keystone Properties" },
+      "status": "Completed",
+      "dueDate": "2025-02-01",
+      "budget": 19500
+    },
+    {
+      "id": "proj_012",
+      "name": "Subscription Management UI",
+      "client": { "id": "cli_002", "name": "Pinnacle Financial Group" },
+      "status": "Active",
+      "dueDate": "2025-06-30",
+      "budget": 27000
+    },
+    {
+      "id": "proj_013",
+      "name": "Warehouse Tracking Dashboard",
+      "client": { "id": "cli_003", "name": "SwiftRide Logistics" },
+      "status": "On Hold",
+      "dueDate": "2025-07-15",
+      "budget": 60000
+    },
+    {
+      "id": "proj_014",
+      "name": "Loyalty Program Interface",
+      "client": { "id": "cli_004", "name": "Velvet & Stone" },
+      "status": "Active",
+      "dueDate": "2025-04-01",
+      "budget": 15000
+    },
+    {
+      "id": "proj_015",
+      "name": "Nonprofit Donor Portal",
+      "client": { "id": "cli_011", "name": "Horizon Foundation" },
+      "status": "Active",
+      "dueDate": "2025-05-30",
+      "budget": 20000
+    },
+    {
+      "id": "proj_016",
+      "name": "Fleet Management Console",
+      "client": { "id": "cli_003", "name": "SwiftRide Logistics" },
+      "status": "Active",
+      "dueDate": "2025-08-01",
+      "budget": 75000
+    },
+    {
+      "id": "proj_017",
+      "name": "Recipe & Menu Builder",
+      "client": { "id": "cli_012", "name": "Savory Table Restaurant Group" },
+      "status": "Completed",
+      "dueDate": "2024-11-30",
+      "budget": 13000
+    },
+    {
+      "id": "proj_018",
+      "name": "Employee Time Tracker",
+      "client": null,
+      "status": "Active",
+      "dueDate": "2025-03-01",
+      "budget": 9500
+    },
+    {
+      "id": "proj_019",
+      "name": "Insurance Claims Workflow",
+      "client": { "id": "cli_013", "name": "TrueNorth Insurance" },
+      "status": "On Hold",
+      "dueDate": "2025-09-15",
+      "budget": 88000
+    },
+    {
+      "id": "proj_020",
+      "name": "Student Enrollment Dashboard",
+      "client": { "id": "cli_014", "name": "Evergreen Academy" },
+      "status": "Active",
+      "dueDate": "2025-04-20",
+      "budget": 32000
+    },
+    {
+      "id": "proj_021",
+      "name": "Appointment Scheduling Widget",
+      "client": { "id": "cli_009", "name": "Meridian Health Partners" },
+      "status": "Completed",
+      "dueDate": "2025-01-10",
+      "budget": 11000
+    },
+    {
+      "id": "proj_022",
+      "name": "Contractor Payments Module",
+      "client": { "id": "cli_015", "name": "BuildRight Construction" },
+      "status": "Active",
+      "dueDate": "2025-05-05",
+      "budget": 38000
+    },
+    {
+      "id": "proj_023",
+      "name": "Content Calendar Tool",
+      "client": { "id": "cli_006", "name": "Cobalt Media Agency" },
+      "status": "Active",
+      "dueDate": "2025-03-20",
+      "budget": 16500
+    },
+    {
+      "id": "proj_024",
+      "name": "Compliance Document Tracker",
+      "client": { "id": "cli_013", "name": "TrueNorth Insurance" },
+      "status": "Active",
+      "dueDate": "2025-06-15",
+      "budget": 29000
+    },
+    {
+      "id": "proj_025",
+      "name": "Product Roadmap Viewer",
+      "client": null,
+      "status": "On Hold",
+      "dueDate": null,
+      "budget": null
+    },
+    {
+      "id": "proj_026",
+      "name": "Sales Pipeline Board",
+      "client": { "id": "cli_016", "name": "Redline Ventures" },
+      "status": "Completed",
+      "dueDate": "2024-10-30",
+      "budget": 24000
+    },
+    {
+      "id": "proj_027",
+      "name": "Tenant Maintenance Portal",
+      "client": { "id": "cli_010", "name": "Keystone Properties" },
+      "status": "Active",
+      "dueDate": "2025-07-01",
+      "budget": 33000
+    },
+    {
+      "id": "proj_028",
+      "name": "Learning Management System",
+      "client": { "id": "cli_014", "name": "Evergreen Academy" },
+      "status": "Active",
+      "dueDate": "2025-08-15",
+      "budget": 67000
+    },
+    {
+      "id": "proj_029",
+      "name": "Client Feedback Survey Tool",
+      "client": { "id": "cli_001", "name": "Greenleaf Organics" },
+      "status": "Completed",
+      "dueDate": "2025-02-14",
+      "budget": 8500
+    },
+    {
+      "id": "proj_030",
+      "name": "Warehouse Barcode Scanner UI",
+      "client": { "id": "cli_007", "name": "Atlas Supply Co." },
+      "status": "Active",
+      "dueDate": "2025-04-10",
+      "budget": 21000
+    },
+    {
+      "id": "proj_031",
+      "name": "Franchise Dashboard",
+      "client": { "id": "cli_012", "name": "Savory Table Restaurant Group" },
+      "status": "On Hold",
+      "dueDate": "2025-10-01",
+      "budget": 55000
+    },
+    {
+      "id": "proj_032",
+      "name": "Donation Campaign Page",
+      "client": { "id": "cli_011", "name": "Horizon Foundation" },
+      "status": "Completed",
+      "dueDate": "2024-12-20",
+      "budget": 7000
+    },
+    {
+      "id": "proj_033",
+      "name": "Dispatch & Routing Console",
+      "client": { "id": "cli_003", "name": "SwiftRide Logistics" },
+      "status": "Active",
+      "dueDate": "2025-06-20",
+      "budget": 49000
+    },
+    {
+      "id": "proj_034",
+      "name": "Invoice Generator Interface",
+      "client": { "id": "cli_015", "name": "BuildRight Construction" },
+      "status": "Active",
+      "dueDate": "2025-03-31",
+      "budget": 17500
+    },
+    {
+      "id": "proj_035",
+      "name": "Social Media Scheduler",
+      "client": { "id": "cli_006", "name": "Cobalt Media Agency" },
+      "status": "Completed",
+      "dueDate": "2025-01-31",
+      "budget": 14000
+    },
+    {
+      "id": "proj_036",
+      "name": "Member Directory & Profiles",
+      "client": { "id": "cli_005", "name": "BrightPath Wellness" },
+      "status": "Active",
+      "dueDate": "2025-05-18",
+      "budget": 23000
+    },
+    {
+      "id": "proj_037",
+      "name": "Risk Assessment Form",
+      "client": { "id": "cli_013", "name": "TrueNorth Insurance" },
+      "status": "On Hold",
+      "dueDate": "2025-07-30",
+      "budget": 36000
+    },
+    {
+      "id": "proj_038",
+      "name": "Property Comparison Tool",
+      "client": { "id": "cli_010", "name": "Keystone Properties" },
+      "status": "Active",
+      "dueDate": "2025-04-25",
+      "budget": 26000
+    },
+    {
+      "id": "proj_039",
+      "name": "Lab Results Viewer",
+      "client": { "id": "cli_009", "name": "Meridian Health Partners" },
+      "status": "Active",
+      "dueDate": "2025-06-10",
+      "budget": 44000
+    },
+    {
+      "id": "proj_040",
+      "name": "Classroom Attendance Tracker",
+      "client": { "id": "cli_014", "name": "Evergreen Academy" },
+      "status": "Completed",
+      "dueDate": "2025-02-28",
+      "budget": 10000
+    },
+    {
+      "id": "proj_041",
+      "name": "Order Status Tracker",
+      "client": { "id": "cli_004", "name": "Velvet & Stone" },
+      "status": "Active",
+      "dueDate": "2025-05-01",
+      "budget": 19000
+    },
+    {
+      "id": "proj_042",
+      "name": "Grant Application Portal",
+      "client": { "id": "cli_011", "name": "Horizon Foundation" },
+      "status": "Active",
+      "dueDate": "2025-09-01",
+      "budget": 31000
+    },
+    {
+      "id": "proj_043",
+      "name": "Kitchen Display System",
+      "client": { "id": "cli_012", "name": "Savory Table Restaurant Group" },
+      "status": "Active",
+      "dueDate": "2025-04-18",
+      "budget": 25000
+    },
+    {
+      "id": "proj_044",
+      "name": "Investment Portfolio View",
+      "client": { "id": "cli_016", "name": "Redline Ventures" },
+      "status": "On Hold",
+      "dueDate": null,
+      "budget": 70000
+    },
+    {
+      "id": "proj_045",
+      "name": "Permit Tracking System",
+      "client": { "id": "cli_015", "name": "BuildRight Construction" },
+      "status": "Active",
+      "dueDate": "2025-05-25",
+      "budget": 28500
+    },
+    {
+      "id": "proj_046",
+      "name": "Campaign Performance Report",
+      "client": { "id": "cli_006", "name": "Cobalt Media Agency" },
+      "status": "Active",
+      "dueDate": "2025-03-10",
+      "budget": null
+    },
+    {
+      "id": "proj_047",
+      "name": "Wellness Check-In App",
+      "client": { "id": "cli_005", "name": "BrightPath Wellness" },
+      "status": "Completed",
+      "dueDate": "2025-01-15",
+      "budget": 16000
+    },
+    {
+      "id": "proj_048",
+      "name": "Board Meeting Minutes Tool",
+      "client": null,
+      "status": "Active",
+      "dueDate": "2025-06-05",
+      "budget": 12500
+    },
+    {
+      "id": "proj_049",
+      "name": "Supplier Comparison Matrix",
+      "client": { "id": "cli_007", "name": "Atlas Supply Co." },
+      "status": "Active",
+      "dueDate": "2025-04-08",
+      "budget": 20500
+    },
+    {
+      "id": "proj_050",
+      "name": "Policy Renewal Scheduler",
+      "client": { "id": "cli_013", "name": "TrueNorth Insurance" },
+      "status": "Active",
+      "dueDate": "2025-08-30",
+      "budget": 39000
+    }
+  ]
+}
